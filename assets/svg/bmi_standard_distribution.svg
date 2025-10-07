@@ -1,0 +1,88 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景和标题 -->
+  <rect width="800" height="500" fill="#f9f9f9"/>
+  <text x="400" y="30" font-family="Arial" font-size="24" text-anchor="middle" fill="#333">中国成年人BMI标准分布图</text>
+  
+  <!-- 图例 -->
+  <rect x="600" y="50" width="15" height="15" fill="#ff6b6b"/>
+  <text x="625" y="63" font-family="Arial" font-size="14" fill="#333">体重过轻</text>
+  <rect x="600" y="75" width="15" height="15" fill="#4ecdc4"/>
+  <text x="625" y="88" font-family="Arial" font-size="14" fill="#333">正常体重</text>
+  <rect x="600" y="100" width="15" height="15" fill="#ffd166"/>
+  <text x="625" y="113" font-family="Arial" font-size="14" fill="#333">超重</text>
+  <rect x="600" y="125" width="15" height="15" fill="#ef476f"/>
+  <text x="625" y="138" font-family="Arial" font-size="14" fill="#333">肥胖</text>
+  
+  <!-- X轴和Y轴 -->
+  <line x1="100" y1="400" x2="700" y2="400" stroke="#333" stroke-width="2"/>
+  <line x1="100" y1="400" x2="100" y2="100" stroke="#333" stroke-width="2"/>
+  
+  <!-- X轴标签和刻度 -->
+  <text x="400" y="430" font-family="Arial" font-size="16" text-anchor="middle" fill="#333">BMI值</text>
+  
+  <!-- BMI刻度 -->
+  <line x1="100" y1="395" x2="100" y2="405" stroke="#333" stroke-width="1"/>
+  <text x="100" y="425" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">10</text>
+  
+  <line x1="200" y1="395" x2="200" y2="405" stroke="#333" stroke-width="1"/>
+  <text x="200" y="425" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">15</text>
+  
+  <line x1="300" y1="395" x2="300" y2="405" stroke="#333" stroke-width="1"/>
+  <text x="300" y="425" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">20</text>
+  
+  <line x1="400" y1="395" x2="400" y2="405" stroke="#333" stroke-width="1"/>
+  <text x="400" y="425" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">25</text>
+  
+  <line x1="500" y1="395" x2="500" y2="405" stroke="#333" stroke-width="1"/>
+  <text x="500" y="425" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">30</text>
+  
+  <line x1="600" y1="395" x2="600" y2="405" stroke="#333" stroke-width="1"/>
+  <text x="600" y="425" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">35</text>
+  
+  <line x1="700" y1="395" x2="700" y2="405" stroke="#333" stroke-width="1"/>
+  <text x="700" y="425" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">40</text>
+  
+  <!-- Y轴标签 -->
+  <text x="60" y="250" font-family="Arial" font-size="14" text-anchor="middle" fill="#333" transform="rotate(-90, 60, 250)">分布比例 (%)</text>
+  
+  <!-- BMI标准区域 -->
+  <!-- 体重过轻: BMI < 18.5 -->
+  <rect x="100" y="150" width="170" height="250" fill="#ff6b6b" opacity="0.6"/>
+  <text x="185" y="120" font-family="Arial" font-size="16" text-anchor="middle" fill="#333">体重过轻</text>
+  <text x="185" y="140" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">BMI &lt; 18.5</text>
+  
+  <!-- 正常体重: 18.5 ≤ BMI < 24 -->
+  <rect x="270" y="100" width="160" height="300" fill="#4ecdc4" opacity="0.6"/>
+  <text x="350" y="70" font-family="Arial" font-size="16" text-anchor="middle" fill="#333">正常体重</text>
+  <text x="350" y="90" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">18.5 ≤ BMI &lt; 24</text>
+  
+  <!-- 超重: 24 ≤ BMI < 28 -->
+  <rect x="430" y="180" width="80" height="220" fill="#ffd166" opacity="0.6"/>
+  <text x="470" y="150" font-family="Arial" font-size="16" text-anchor="middle" fill="#333">超重</text>
+  <text x="470" y="170" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">24 ≤ BMI &lt; 28</text>
+  
+  <!-- 肥胖: BMI ≥ 28 -->
+  <rect x="510" y="220" width="190" height="180" fill="#ef476f" opacity="0.6"/>
+  <text x="605" y="190" font-family="Arial" font-size="16" text-anchor="middle" fill="#333">肥胖</text>
+  <text x="605" y="210" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">BMI ≥ 28</text>
+  
+  <!-- 数据条形图 -->
+  <!-- 体重过轻 -->
+  <rect x="150" y="350" width="40" height="50" fill="#ff6b6b"/>
+  <text x="170" y="340" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">10%</text>
+  
+  <!-- 正常体重 -->
+  <rect x="330" y="200" width="40" height="200" fill="#4ecdc4"/>
+  <text x="350" y="190" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">50%</text>
+  
+  <!-- 超重 -->
+  <rect x="460" y="300" width="40" height="100" fill="#ffd166"/>
+  <text x="480" y="290" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">25%</text>
+  
+  <!-- 肥胖 -->
+  <rect x="580" y="330" width="40" height="70" fill="#ef476f"/>
+  <text x="600" y="320" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">15%</text>
+  
+  <!-- 说明文字 -->
+  <text x="400" y="460" font-family="Arial" font-size="14" text-anchor="middle" fill="#666">数据来源：中国营养学会《中国居民膳食指南》</text>
+</svg>

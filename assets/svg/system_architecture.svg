@@ -1,0 +1,70 @@
+<svg width="900" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景和标题 -->
+  <rect width="900" height="600" fill="#f9f9f9"/>
+  <text x="450" y="40" font-family="Arial" font-size="24" text-anchor="middle" fill="#333">智能健身系统架构图</text>
+  
+  <!-- 表现层 -->
+  <rect x="350" y="80" width="200" height="60" rx="10" fill="#4a90e2"/>
+  <text x="450" y="115" font-family="Arial" font-size="16" text-anchor="middle" fill="white">表现层 (GUI)</text>
+  
+  <!-- 业务逻辑层 -->
+  <rect x="300" y="180" width="300" height="60" rx="10" fill="#50c878"/>
+  <text x="450" y="215" font-family="Arial" font-size="16" text-anchor="middle" fill="white">业务逻辑层</text>
+  
+  <!-- 数据访问层 -->
+  <rect x="350" y="280" width="200" height="60" rx="10" fill="#ffd166"/>
+  <text x="450" y="315" font-family="Arial" font-size="16" text-anchor="middle" fill="#333">数据访问层</text>
+  
+  <!-- 数据存储层 -->
+  <rect x="300" y="380" width="300" height="60" rx="10" fill="#ff6b6b"/>
+  <text x="450" y="415" font-family="Arial" font-size="16" text-anchor="middle" fill="white">数据存储层</text>
+  
+  <!-- 组件框 -->
+  <!-- 表现层组件 -->
+  <rect x="100" y="160" width="180" height="120" rx="5" fill="#e3f2fd" stroke="#4a90e2" stroke-width="1"/>
+  <text x="190" y="180" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">登录界面</text>
+  <text x="190" y="205" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">主界面</text>
+  <text x="190" y="230" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">图表展示</text>
+  <text x="190" y="255" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">计划显示</text>
+  
+  <!-- 业务逻辑层组件 -->
+  <rect x="300" y="260" width="300" height="120" rx="5" fill="#e8f5e9" stroke="#50c878" stroke-width="1"/>
+  <text x="450" y="280" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">计划生成器</text>
+  <text x="450" y="305" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">图表服务</text>
+  <text x="450" y="330" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">日志服务</text>
+  <text x="450" y="355" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">语音控制</text>
+  
+  <!-- 数据存储层组件 -->
+  <rect x="620" y="160" width="180" height="120" rx="5" fill="#fff3e0" stroke="#ff6b6b" stroke-width="1"/>
+  <text x="710" y="180" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">用户数据</text>
+  <text x="710" y="205" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">训练日志</text>
+  <text x="710" y="230" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">健身计划</text>
+  <text x="710" y="255" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">器材数据库</text>
+  
+  <!-- 连接线 -->
+  <!-- 层间连接 -->
+  <line x1="450" y1="140" x2="450" y2="180" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="450" y1="240" x2="450" y2="280" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="450" y1="340" x2="450" y2="380" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- 组件连接 -->
+  <line x1="280" y1="195" x2="300" y2="195" stroke="#333" stroke-width="1" marker-end="url(#arrowhead_small)"/>
+  <line x1="280" y1="220" x2="300" y2="220" stroke="#333" stroke-width="1" marker-end="url(#arrowhead_small)"/>
+  <line x1="280" y1="245" x2="300" y2="245" stroke="#333" stroke-width="1" marker-end="url(#arrowhead_small)"/>
+  <line x1="280" y1="270" x2="300" y2="270" stroke="#333" stroke-width="1" marker-end="url(#arrowhead_small)"/>
+  
+  <line x1="600" y1="280" x2="620" y2="280" stroke="#333" stroke-width="1" marker-end="url(#arrowhead_small)"/>
+  <line x1="600" y1="305" x2="620" y2="305" stroke="#333" stroke-width="1" marker-end="url(#arrowhead_small)"/>
+  <line x1="600" y1="330" x2="620" y2="330" stroke="#333" stroke-width="1" marker-end="url(#arrowhead_small)"/>
+  <line x1="600" y1="355" x2="620" y2="355" stroke="#333" stroke-width="1" marker-end="url(#arrowhead_small)"/>
+  
+  <!-- 箭头标记定义 -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="arrowhead_small" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+      <polygon points="0 0, 6 2, 0 4" fill="#333"/>
+    </marker>
+  </defs>
+</svg>
